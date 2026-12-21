@@ -1,0 +1,7 @@
+direction,gateway,c0,L_m,d_rho_below_0p1_m,sigma_shadow_db
+Uplink,GA,0.726,208.0,412.0,6.04
+Uplink,GB,0.912,96.1,212.0,6.07
+Uplink,GC,0.695,361.5,701.0,7.3
+Downlink,GA,0.702,214.5,418.0,4.77
+Downlink,GB,0.775,153.1,313.0,5.04
+Downlink,GC,0.615,394.7,717.0,7.09
